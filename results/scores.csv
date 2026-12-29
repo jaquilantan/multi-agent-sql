@@ -1,0 +1,7 @@
+setup,correct,questions,cost_usd
+one call,12,30,0.058
+"one call, vote of five",15,30,0.294
+"one call, vote plus tester",14,30,0.900
+three agents,16,30,0.089
+"three agents, vote of five",15,30,0.274
+"three agents, vote plus tester",15,30,0.803
